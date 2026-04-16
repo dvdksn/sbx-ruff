@@ -1,0 +1,9 @@
+{
+  "install": [
+    {
+      "command": "uv tool install ruff@latest",
+      "user": "1000",
+      "description": "Install Ruff"
+    }
+  ]
+}

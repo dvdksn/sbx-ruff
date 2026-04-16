@@ -1,0 +1,7 @@
+{
+  "schemaVersion": "1",
+  "kind": "plugin",
+  "name": "ruff-lint",
+  "displayName": "Ruff Linter",
+  "description": "Python linting with shared team config"
+}
